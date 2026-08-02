@@ -1,0 +1,679 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Joice George — Software Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <div class="grid-overlay"></div>
+
+    <header>
+        <nav class="navbar">
+            <div class="tab-bar">
+                <a href="#home" class="tab active"><span class="tab-dot"></span>home.jsx</a>
+                <a href="#about" class="tab"><span class="tab-dot"></span>about.md</a>
+                <a href="#education" class="tab"><span class="tab-dot"></span>education.json</a>
+                <a href="#experience" class="tab"><span class="tab-dot"></span>experience.log</a>
+                <a href="#projects" class="tab"><span class="tab-dot"></span>projects/</a>
+                <a href="#certifications" class="tab"><span class="tab-dot"></span>certs.yaml</a>
+                <a href="#skills" class="tab"><span class="tab-dot"></span>skills.env</a>
+                <a href="#contact" class="tab"><span class="tab-dot"></span>contact.sh</a>
+            </div>
+            <div class="nav-actions">
+                <a href="Updated_RESUME.pdf" target="_blank" class="btn-resume"><i class="fas fa-file-arrow-down"></i> resume.pdf</a>
+                <a href="https://linkedin.com/in/joice-grge" target="_blank" class="icon-link" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+            </div>
+            <button class="hamburger" aria-label="Toggle menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </nav>
+        <div class="mobile-menu">
+            <a href="#home">home.jsx</a>
+            <a href="#about">about.md</a>
+            <a href="#education">education.json</a>
+            <a href="#experience">experience.log</a>
+            <a href="#projects">projects/</a>
+            <a href="#certifications">certs.yaml</a>
+            <a href="#skills">skills.env</a>
+            <a href="#contact">contact.sh</a>
+            <a href="Updated_RESUME.pdf" target="_blank">resume.pdf ↓</a>
+        </div>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <div class="terminal-window hero-terminal">
+                        <div class="terminal-chrome">
+                            <span class="dot dot-red"></span>
+                            <span class="dot dot-amber"></span>
+                            <span class="dot dot-green"></span>
+                            <span class="terminal-path">joice@portfolio ~ %</span>
+                        </div>
+                        <div class="terminal-body">
+                            <p class="line"><span class="prompt">$</span> whoami</p>
+                            <h1 class="name"><span id="typed-name"></span><span class="cursor-blink">_</span></h1>
+                            <p class="line"><span class="prompt">$</span> cat role.txt</p>
+                            <h2 class="role">Software Developer &mdash; Full-Stack &amp; AI Systems</h2>
+                            <p class="line"><span class="prompt">$</span> cat about.txt</p>
+                            <p class="description">
+                                I build fast, accessible, production-ready web and mobile experiences —
+                                from REST APIs to the interfaces on top of them.
+                            </p>
+                            <div class="cta-buttons">
+                                <a href="#projects" class="btn btn-primary">./view-projects</a>
+                                <a href="#contact" class="btn btn-secondary">./get-in-touch</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-image-wrapper">
+                    <div class="hero-image">
+                        <img src="profile.jpg" alt="Joice George profile picture">
+                    </div>
+                    <span class="status-chip"><span class="status-dot"></span> open to work</span>
+                    <div class="floating-icon icon-code"><i class="fas fa-code"></i></div>
+                    <div class="floating-icon icon-laptop"><i class="fas fa-laptop-code"></i></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about-section">
+            <div class="container">
+                <p class="eyebrow">// 01 — about</p>
+                <h2 class="section-title">About Me</h2>
+                <div class="about-container">
+                    <div class="profile-summary">
+                        <p>
+                            Motivated and detail-oriented postgraduate in Computer Science with a solid grounding in core
+                            programming concepts and hands-on experience in backend and full-stack development. Skilled in Python, Java, PHP,
+                            MySQL, MongoDB, SQL, Flutter, HTML, CSS, Generative AI (prompting), Angular, Mint Linux, and Asterisk, with
+                            practical exposure gained through academic projects, internships, and technical workshops. Strong analytical and
+                            problem-solving abilities, combined with excellent communication and teamwork skills, with a proven ability to design
+                            RESTful APIs, manage databases, and deliver scalable mobile and web solutions. Eager to leverage technical expertise
+                            and an innovative mindset to contribute effectively in dynamic, fast-paced environments and drive impactful solutions.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education Section -->
+        <section id="education" class="education-section">
+            <div class="container">
+                <p class="eyebrow">// 02 — education</p>
+                <h2 class="section-title">Education</h2>
+                <h3 class="subsection-title">git log --oneline</h3>
+
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <div class="timeline-date">2024 &ndash; 2026</div>
+                            <div class="timeline-degree">Master of Computer Applications (MCA)</div>
+                            <div class="timeline-institution">Kristu Jayanti College, Bengaluru</div>
+                            <div class="timeline-grade">78.4%</div>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <div class="timeline-date">2020 &ndash; 2023</div>
+                            <div class="timeline-degree">Bachelor of Computer Applications (BCA)</div>
+                            <div class="timeline-institution">Kristu Jyoti College, Kerala</div>
+                            <div class="timeline-grade">74%</div>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <div class="timeline-date">2019 &ndash; 2020</div>
+                            <div class="timeline-degree">Class XII (CBSE)</div>
+                            <div class="timeline-institution">Placid Vidya Vihar Senior Secondary School</div>
+                            <div class="timeline-grade">86.2%</div>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <div class="timeline-date">2017 &ndash; 2018</div>
+                            <div class="timeline-degree">Class X (CBSE)</div>
+                            <div class="timeline-institution">Placid Vidya Vihar Senior Secondary School</div>
+                            <div class="timeline-grade">88.6%</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section id="experience" class="experience-section">
+            <div class="container">
+                <p class="eyebrow">// 03 — experience</p>
+                <h2 class="section-title">Experience</h2>
+
+                <div class="experience-grid">
+                    <div class="experience-card">
+                        <div class="card-header">
+                            <div class="role-icon"><i class="fas fa-database"></i></div>
+                            <div>
+                                <h4>Data Annotator (AI Platform)</h4>
+                                <div class="company">Nabet IT Services</div>
+                                <div class="duration">MAR 17, 2026 &ndash; PRESENT</div>
+                            </div>
+                        </div>
+                        <ul class="job-details">
+                            <li>Performing high-quality data annotation and labeling on a secure AI platform to train and optimize advanced machine learning models.</li>
+                            <li>Classifying, tagging, and structuring complex datasets to enhance the precision, performance, and training efficiency of AI systems.</li>
+                            <li>Collaborating on data quality validation processes to maintain strict accuracy and consistency standards across datasets.</li>
+                        </ul>
+                    </div>
+
+                    <div class="experience-card">
+                        <div class="card-header">
+                            <div class="role-icon"><i class="fas fa-users-cog"></i></div>
+                            <div>
+                                <h4>Application Developer Intern</h4>
+                                <div class="company">Bee Peaks Private Limited</div>
+                                <div class="duration">MAR 2, 2026 &ndash; MAY 31, 2026</div>
+                            </div>
+                        </div>
+                        <ul class="job-details">
+                            <li>Building a Progressive Web Application named <strong>Smart Workforce Management System</strong> for HR administrators and employees.</li>
+                            <li>Designing and implementing frontend modules using React for a seamless, offline-first user experience.</li>
+                            <li>Developing backend RESTful APIs with Django, integrating Motor driver for asynchronous CRUD operations on MongoDB.</li>
+                            <li>Creating automated features for employee check-in/check-out and role-based attendance reporting.</li>
+                        </ul>
+                    </div>
+
+                    <div class="experience-card">
+                        <div class="card-header">
+                            <div class="role-icon"><i class="fas fa-brain"></i></div>
+                            <div>
+                                <h4>Trainee &mdash; AI for Skilling (Data Science)</h4>
+                                <div class="company">Capgemini (with NASSCOM)</div>
+                                <div class="duration">JAN 31, 2026 &ndash; MAR 31, 2026</div>
+                            </div>
+                        </div>
+                        <ul class="job-details">
+                            <li>Completed the "AI for Skilling &ndash; Digital Academy" program specializing in Data Science and AI.</li>
+                            <li>Acquired theoretical and practical insight into real-world AI and Data Science methodologies.</li>
+                            <li>Gained hands-on knowledge in ML principles, data pipelines, and data-driven decision workflows.</li>
+                        </ul>
+                    </div>
+
+                    <div class="experience-card">
+                        <div class="card-header">
+                            <div class="role-icon"><i class="fas fa-laptop-code"></i></div>
+                            <div>
+                                <h4>Backend Intern</h4>
+                                <div class="company">Software Development Cell, Kristu Jayanti College</div>
+                                <div class="duration">JUN 2025 &ndash; JUL 2025</div>
+                            </div>
+                        </div>
+                        <ul class="job-details">
+                            <li>Developed backend APIs for Student Orbit, a campus web app, using Java (IntelliJ IDE) and MongoDB.</li>
+                            <li>Implemented Event RSVP, Leave/On-Duty Application, Timetable, and Calendar features via custom HTTP handlers.</li>
+                            <li>Designed RESTful endpoints for student requests and admin actions, ensuring smooth data flow between frontend and backend.</li>
+                            <li>Performed CRUD operations and data management using MongoDB Compass for real-time updates.</li>
+                            <li>Collaborated with frontend developers to integrate APIs and ensure a seamless experience.</li>
+                        </ul>
+                    </div>
+
+                    <div class="experience-card">
+                        <div class="card-header">
+                            <div class="role-icon"><i class="fas fa-headset"></i></div>
+                            <div>
+                                <h4>Technical Support Engineer</h4>
+                                <div class="company">astTECS Private Limited, Domlur, Bangalore</div>
+                                <div class="duration">JUL 2023 &ndash; APR 2024</div>
+                            </div>
+                        </div>
+                        <ul class="job-details">
+                            <li>Provided technical support for IPPBX, CCD (Call Center Dialer), and Asterisk-based telephony systems.</li>
+                            <li>Configured and troubleshot softphones like Zoiper, X-Lite, and MicroSIP, as well as gateways and IP phones.</li>
+                            <li>Worked on Linux-based systems (Mint, CentOS) using PuTTY and Bitvise for remote server access and issue resolution.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects-section">
+            <div class="container">
+                <p class="eyebrow">// 04 — projects</p>
+                <h2 class="section-title">Featured Projects</h2>
+                <div class="projects-container">
+
+                    <div class="project-card">
+                        <div class="project-image-wrapper">
+                            <img src="mlmphoto.png" alt="Network Marketing (MLM) Management System Preview" class="project-image">
+                            <span class="repo-badge"><i class="fas fa-code-branch"></i> committed</span>
+                        </div>
+                        <div class="project-content">
+                            <div class="project-meta"><span class="project-date">2026</span></div>
+                            <h3 class="project-title">Network Marketing (MLM) Management System</h3>
+                            <p class="project-desc">A comprehensive MLM and commission management platform handling user hierarchies, subscription payments, and automated commission payouts.</p>
+                            <div class="tech-stack-container">
+                                <span class="tech-badge">Python</span>
+                                <span class="tech-badge">Django</span>
+                                <span class="tech-badge">MySQL</span>
+                                <span class="tech-badge">HTML/CSS</span>
+                                <span class="tech-badge">JavaScript</span>
+                            </div>
+                            <a href="https://github.com/joicegrge/MLM" target="_blank" class="btn-project-link"><i class="fab fa-github"></i> View Project</a>
+                        </div>
+                    </div>
+
+                    <div class="project-card">
+                        <div class="project-image-wrapper">
+                            <img src="beepeakslogo.png" alt="Smart Workforce Management System Preview" class="project-image" style="object-fit: contain; padding: 15px; background: rgba(94,234,212,0.04);">
+                            <span class="repo-badge"><i class="fas fa-code-branch"></i> in progress</span>
+                        </div>
+                        <div class="project-content">
+                            <div class="project-meta"><span class="project-date">Mar 2026 &ndash; May 2026</span></div>
+                            <h3 class="project-title">Smart Workforce Management System</h3>
+                            <p class="project-desc">A full-stack HR management web application built with React.js, Django, and MongoDB Atlas for attendance, leave requests, payroll, and workforce operations.</p>
+                            <div class="tech-stack-container">
+                                <span class="tech-badge">React.js</span>
+                                <span class="tech-badge">Python Django</span>
+                                <span class="tech-badge">MongoDB Atlas</span>
+                                <span class="tech-badge">HTML</span>
+                                <span class="tech-badge">CSS</span>
+                                <span class="tech-badge">JS</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/BeePeaks/BeePeaks-HRMS-Frontend" target="_blank" class="btn-project-link"><i class="fab fa-github"></i> Frontend</a>
+                                <a href="https://github.com/BeePeaks/BeePeaks-HRMS-Backend" target="_blank" class="btn-project-link"><i class="fab fa-github"></i> Backend</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="project-card">
+                        <div class="project-image-wrapper">
+                            <img src="healthguard_preview.png" alt="HealthGuard AI Preview" class="project-image">
+                            <span class="repo-badge"><i class="fas fa-code-branch"></i> in progress</span>
+                        </div>
+                        <div class="project-content">
+                            <div class="project-meta"><span class="project-date">Aug 2025 &ndash; Present</span></div>
+                            <h3 class="project-title">HealthGuard AI</h3>
+                            <p class="project-desc">An AI-powered health companion leveraging the Gemini API and OpenAI models for symptom analysis and personalized health insights.</p>
+                            <div class="tech-stack-container">
+                                <span class="tech-badge">Python</span>
+                                <span class="tech-badge">Flask</span>
+                                <span class="tech-badge">MongoDB</span>
+                                <span class="tech-badge">Gemini API</span>
+                                <span class="tech-badge">TensorFlow</span>
+                                <span class="tech-badge">OpenAI Models</span>
+                            </div>
+                            <a href="https://github.com/Joeld0013/SDG_CUREINTEL" target="_blank" class="btn-project-link"><i class="fab fa-github"></i> View Project</a>
+                        </div>
+                    </div>
+
+                    <div class="project-card">
+                        <div class="project-image-wrapper">
+                            <img src="studentorbit_preview.png" alt="Student Orbit Preview" class="project-image">
+                            <span class="repo-badge"><i class="fas fa-code-branch"></i> committed</span>
+                        </div>
+                        <div class="project-content">
+                            <div class="project-meta"><span class="project-date">Jun 2025 &ndash; Jul 2025</span></div>
+                            <h3 class="project-title">Campus Connect &ndash; Web Event &amp; Leave Management</h3>
+                            <p class="project-desc">A dynamic event and RSVP system for students and administrators with real-time analytics and email integration.</p>
+                            <div class="tech-stack-container">
+                                <span class="tech-badge">Java</span>
+                                <span class="tech-badge">MongoDB</span>
+                                <span class="tech-badge">Angular</span>
+                                <span class="tech-badge">HTML</span>
+                                <span class="tech-badge">CSS</span>
+                            </div>
+                            <a href="https://github.com/joicegrge/Campus-Connect" target="_blank" class="btn-project-link"><i class="fab fa-github"></i> View Project</a>
+                        </div>
+                    </div>
+
+                    <div class="project-card">
+                        <div class="project-image-wrapper">
+                            <img src="eventmanagement_preview.jpg" alt="Event Management System Preview" class="project-image">
+                            <span class="repo-badge"><i class="fas fa-code-branch"></i> committed</span>
+                        </div>
+                        <div class="project-content">
+                            <div class="project-meta"><span class="project-date">Jan 2025 &ndash; May 2025</span></div>
+                            <h3 class="project-title">Event Management System</h3>
+                            <p class="project-desc">A comprehensive event management website for booking and hosting events across the country.</p>
+                            <div class="tech-stack-container">
+                                <span class="tech-badge">HTML</span>
+                                <span class="tech-badge">CSS</span>
+                                <span class="tech-badge">JS</span>
+                                <span class="tech-badge">PHP</span>
+                                <span class="tech-badge">MySQL</span>
+                                <span class="tech-badge">SQL</span>
+                            </div>
+                            <a href="https://github.com/joicegrge/Event-Management-System" target="_blank" class="btn-project-link"><i class="fab fa-github"></i> View Project</a>
+                        </div>
+                    </div>
+
+                    <div class="project-card">
+                        <div class="project-image-wrapper">
+                            <img src="course_registration_preview.png" alt="Elective Course Registration System Preview" class="project-image">
+                            <span class="repo-badge"><i class="fas fa-code-branch"></i> committed</span>
+                        </div>
+                        <div class="project-content">
+                            <div class="project-meta"><span class="project-date">2024</span></div>
+                            <h3 class="project-title">Elective Course Registration System</h3>
+                            <p class="project-desc">An online platform allowing students to choose optional subjects based on interests, eligibility, and seat availability.</p>
+                            <div class="tech-stack-container">
+                                <span class="tech-badge">Java</span>
+                                <span class="tech-badge">Maven</span>
+                                <span class="tech-badge">MongoDB</span>
+                                <span class="tech-badge">HTML</span>
+                                <span class="tech-badge">CSS</span>
+                                <span class="tech-badge">JS</span>
+                            </div>
+                            <a href="https://github.com/joicegrge/KJC_Internship/tree/main/ElectiveCourseRegistrationSystem" target="_blank" class="btn-project-link"><i class="fab fa-github"></i> View Project</a>
+                        </div>
+                    </div>
+
+                    <div class="project-card">
+                        <div class="project-image-wrapper">
+                            <img src="event_ticketing_preview.png" alt="Event Ticketing System Preview" class="project-image">
+                            <span class="repo-badge"><i class="fas fa-code-branch"></i> committed</span>
+                        </div>
+                        <div class="project-content">
+                            <div class="project-meta"><span class="project-date">2024</span></div>
+                            <h3 class="project-title">Event Ticketing System (Java)</h3>
+                            <p class="project-desc">A small-scale event booking system for reserving tickets, featuring an admin dashboard for efficient management.</p>
+                            <div class="tech-stack-container">
+                                <span class="tech-badge">Java</span>
+                                <span class="tech-badge">Maven</span>
+                                <span class="tech-badge">MongoDB</span>
+                                <span class="tech-badge">HTML</span>
+                                <span class="tech-badge">CSS</span>
+                                <span class="tech-badge">JS</span>
+                            </div>
+                            <a href="https://github.com/joicegrge/KJC_Internship/tree/main/Day-11_event-ticket-system" target="_blank" class="btn-project-link"><i class="fab fa-github"></i> View Project</a>
+                        </div>
+                    </div>
+
+                    <div class="project-card">
+                        <div class="project-image-wrapper">
+                            <img src="login.jpg" alt="Student Orbit App Preview" class="project-image">
+                            <span class="repo-badge"><i class="fas fa-code-branch"></i> committed</span>
+                        </div>
+                        <div class="project-content">
+                            <div class="project-meta"><span class="project-date">2025</span></div>
+                            <h3 class="project-title">Student Orbit</h3>
+                            <p class="project-desc">A smart campus platform bridging students and faculty, facilitating event updates and resource sharing.</p>
+                            <div class="tech-stack-container">
+                                <span class="tech-badge">Flutter</span>
+                                <span class="tech-badge">Dart</span>
+                                <span class="tech-badge">MongoDB</span>
+                                <span class="tech-badge">Android</span>
+                                <span class="tech-badge">HTML</span>
+                                <span class="tech-badge">CSS</span>
+                                <span class="tech-badge">JS</span>
+                            </div>
+                            <a href="https://github.com/joicegrge/Student-Orbit" target="_blank" class="btn-project-link"><i class="fab fa-github"></i> View Project</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Certifications Section -->
+        <section id="certifications" class="certifications-section">
+            <div class="container">
+                <p class="eyebrow">// 05 — certifications</p>
+                <h2 class="section-title">Certifications &amp; Achievements</h2>
+                <p class="section-description">A showcase of validations and milestones from my technical journey.</p>
+                <div class="certifications-container">
+
+                    <div class="certification-card">
+                        <div class="certification-image-wrapper">
+                            <img src="beepeaks_internship_cert.png" alt="Bee Peaks Internship Completion Certificate" class="certification-image">
+                        </div>
+                        <div class="certification-content">
+                            <div class="certification-meta"><span class="certification-date">Mar 2026 &ndash; May 2026</span></div>
+                            <h3 class="certification-title">Application Developer Internship</h3>
+                            <p class="certification-desc">Completed a professional internship as an Application Developer at BeePeaks Private Limited, contributing to the Smart Workforce Management System.</p>
+                            <a href="Joice%20George%20-%20Internship%20Completion%20Certificate%20.pdf" target="_blank" class="btn-certification-link"><i class="fas fa-external-link-alt"></i> View Certificate</a>
+                        </div>
+                    </div>
+
+                    <div class="certification-card">
+                        <div class="certification-image-wrapper">
+                            <img src="futureskills_prime_cert.png" alt="Future Skills Prime Certification" class="certification-image">
+                        </div>
+                        <div class="certification-content">
+                            <div class="certification-meta"><span class="certification-date">Mar 25, 2026</span></div>
+                            <h3 class="certification-title">Data Science &amp; ML (NASSCOM)</h3>
+                            <p class="certification-desc">Completed the Data Science and Machine Learning certification under FutureSkills Prime and NASSCOM, Silver category score of 67%.</p>
+                            <a href="Joice_George_Silver_67.pdf" target="_blank" class="btn-certification-link"><i class="fas fa-external-link-alt"></i> View Certificate</a>
+                        </div>
+                    </div>
+
+                    <div class="certification-card">
+                        <div class="certification-image-wrapper">
+                            <img src="ef_set_cert.png" alt="EF SET English Certification" class="certification-image">
+                        </div>
+                        <div class="certification-content">
+                            <div class="certification-meta"><span class="certification-date">Feb 27, 2026</span></div>
+                            <h3 class="certification-title">EF SET English (C2 Proficient)</h3>
+                            <p class="certification-desc">Achieved a C2 Proficient score of 79/100, demonstrating advanced communication skills for professional and academic standards.</p>
+                            <a href="EF%20SET%20Certificate_Joice.pdf" target="_blank" class="btn-certification-link"><i class="fas fa-external-link-alt"></i> View Certificate</a>
+                        </div>
+                    </div>
+
+                    <div class="certification-card">
+                        <div class="certification-image-wrapper">
+                            <img src="sdgforge_cert.jpg" alt="SDGFORGE Hackathon Certificate" class="certification-image">
+                        </div>
+                        <div class="certification-content">
+                            <div class="certification-meta"><span class="certification-date">Aug 13&ndash;14, 2025</span></div>
+                            <h3 class="certification-title">SDGFORGE (Hackathon)</h3>
+                            <p class="certification-desc">Certificate of Participation for the SDGFORGE Hackathon at the intercollegiate fest "CUEST 2.0".</p>
+                            <a href="sdgforge_cert.jpg" target="_blank" class="btn-certification-link"><i class="fas fa-external-link-alt"></i> View Certificate</a>
+                        </div>
+                    </div>
+
+                    <div class="certification-card">
+                        <div class="certification-image-wrapper">
+                            <img src="internship_cert.png" alt="Internship Completion Certificate" class="certification-image">
+                        </div>
+                        <div class="certification-content">
+                            <div class="certification-meta"><span class="certification-date">Jun 2025 &ndash; Jul 2025</span></div>
+                            <h3 class="certification-title">Internship Completion</h3>
+                            <p class="certification-desc">Awarded by Kristu Jayanti Software Development Centre for completing an internship with strong proficiency across languages.</p>
+                            <a href="internship_cert.png" target="_blank" class="btn-certification-link"><i class="fas fa-external-link-alt"></i> View Certificate</a>
+                        </div>
+                    </div>
+
+                    <div class="certification-card">
+                        <div class="certification-image-wrapper">
+                            <img src="ar_vr_workshop.png" alt="Virtual and Augmented Reality Workshop Certificate" class="certification-image">
+                        </div>
+                        <div class="certification-content">
+                            <div class="certification-meta"><span class="certification-date">Nov 7&ndash;8, 2024</span></div>
+                            <h3 class="certification-title">Virtual and Augmented Reality</h3>
+                            <p class="certification-desc">Participation in the National Level Workshop on VR/AR organized by the Department of Computer Science (PG), Kristu Jayanti College.</p>
+                            <a href="ar_vr_workshop.png" target="_blank" class="btn-certification-link"><i class="fas fa-external-link-alt"></i> View Certificate</a>
+                        </div>
+                    </div>
+
+                    <div class="certification-card">
+                        <div class="certification-image-wrapper">
+                            <img src="azure_fundamentals.png" alt="Azure Fundamentals Certificate" class="certification-image">
+                        </div>
+                        <div class="certification-content">
+                            <div class="certification-meta"><span class="certification-date">Nov 20, 2024</span></div>
+                            <h3 class="certification-title">Azure Fundamentals</h3>
+                            <p class="certification-desc">Foundational knowledge of cloud services and how they're provided with Microsoft Azure.</p>
+                            <a href="azure_fundamentals.png" target="_blank" class="btn-certification-link"><i class="fas fa-external-link-alt"></i> View Certificate</a>
+                        </div>
+                    </div>
+
+                    <div class="certification-card">
+                        <div class="certification-image-wrapper">
+                            <img src="java_infosys.png" alt="Programming using Java Certificate" class="certification-image">
+                        </div>
+                        <div class="certification-content">
+                            <div class="certification-meta"><span class="certification-date">Nov 10, 2024</span></div>
+                            <h3 class="certification-title">Programming using Java</h3>
+                            <p class="certification-desc">Course completion certificate from Infosys Springboard, validating core Java programming skills and concepts.</p>
+                            <a href="java_infosys.png" target="_blank" class="btn-certification-link"><i class="fas fa-external-link-alt"></i> View Certificate</a>
+                        </div>
+                    </div>
+
+                    <div class="certification-card">
+                        <div class="certification-image-wrapper">
+                            <img src="azure_certified.png" alt="Microsoft Certified: Azure Fundamentals" class="certification-image">
+                        </div>
+                        <div class="certification-content">
+                            <div class="certification-meta"><span class="certification-date">Feb 5, 2025</span></div>
+                            <h3 class="certification-title">Microsoft Certified: Azure Fundamentals</h3>
+                            <p class="certification-desc">Official Microsoft Certification validating foundational knowledge of cloud concepts, Azure services, and security.</p>
+                            <a href="azure_certified.png" target="_blank" class="btn-certification-link"><i class="fas fa-external-link-alt"></i> View Certificate</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills-section">
+            <div class="container">
+                <p class="eyebrow">// 06 — skills</p>
+                <h2 class="section-title">Technical Skills</h2>
+                <div class="skills-container">
+
+                    <div class="skill-category">
+                        <h3 class="skill-category-title"><span class="import-kw">import</span> languages</h3>
+                        <div class="skill-grid">
+                            <div class="skill-item"><i class="fab fa-python skill-icon" style="color:#3776AB;"></i><span class="skill-name">Python</span></div>
+                            <div class="skill-item"><i class="fab fa-java skill-icon" style="color:#E76F00;"></i><span class="skill-name">Java</span></div>
+                            <div class="skill-item"><i class="fab fa-php skill-icon" style="color:#8892BF;"></i><span class="skill-name">PHP</span></div>
+                            <div class="skill-item"><i class="fas fa-database skill-icon" style="color:#5EEAD4;"></i><span class="skill-name">SQL</span></div>
+                            <div class="skill-item"><i class="fab fa-html5 skill-icon" style="color:#E34F26;"></i><span class="skill-name">HTML</span></div>
+                            <div class="skill-item"><i class="fab fa-css3-alt skill-icon" style="color:#2965F1;"></i><span class="skill-name">CSS</span></div>
+                            <div class="skill-item"><i class="fas fa-file-code skill-icon" style="color:#A8B9CC;"></i><span class="skill-name">C</span></div>
+                            <div class="skill-item"><i class="fas fa-file-code skill-icon" style="color:#F5A623;"></i><span class="skill-name">C++</span></div>
+                        </div>
+                    </div>
+
+                    <div class="skill-category">
+                        <h3 class="skill-category-title"><span class="import-kw">import</span> frameworks</h3>
+                        <div class="skill-grid">
+                            <div class="skill-item"><i class="fab fa-angular skill-icon" style="color:#DD0031;"></i><span class="skill-name">Angular</span></div>
+                            <div class="skill-item"><i class="fab fa-android skill-icon" style="color:#3DDC84;"></i><span class="skill-name">Flutter</span></div>
+                        </div>
+                    </div>
+
+                    <div class="skill-category">
+                        <h3 class="skill-category-title"><span class="import-kw">import</span> databases</h3>
+                        <div class="skill-grid">
+                            <div class="skill-item"><i class="fas fa-database skill-icon" style="color:#5EEAD4;"></i><span class="skill-name">MySQL</span></div>
+                            <div class="skill-item"><i class="fas fa-leaf skill-icon" style="color:#4ADE80;"></i><span class="skill-name">MongoDB</span></div>
+                        </div>
+                    </div>
+
+                    <div class="skill-category">
+                        <h3 class="skill-category-title"><span class="import-kw">import</span> core_concepts</h3>
+                        <div class="skill-grid">
+                            <div class="skill-item"><i class="fas fa-cubes skill-icon" style="color:#F5A623;"></i><span class="skill-name">OOPS</span></div>
+                            <div class="skill-item"><i class="fas fa-network-wired skill-icon" style="color:#4ADE80;"></i><span class="skill-name">DSA</span></div>
+                            <div class="skill-item"><i class="fas fa-globe skill-icon" style="color:#5EEAD4;"></i><span class="skill-name">Web Development</span></div>
+                            <div class="skill-item"><i class="fas fa-mobile-alt skill-icon" style="color:#A78BFA;"></i><span class="skill-name">Mobile App Dev</span></div>
+                            <div class="skill-item"><i class="fas fa-laptop-code skill-icon" style="color:#FF6B6B;"></i><span class="skill-name">Software Development</span></div>
+                        </div>
+                    </div>
+
+                    <div class="skill-category">
+                        <h3 class="skill-category-title"><span class="import-kw">import</span> tools</h3>
+                        <div class="skill-grid">
+                            <div class="skill-item"><i class="fab fa-linux skill-icon" style="color:#F5A623;"></i><span class="skill-name">Linux (Mint)</span></div>
+                            <div class="skill-item"><i class="fas fa-phone-alt skill-icon" style="color:#FF6B6B;"></i><span class="skill-name">Asterisk</span></div>
+                            <div class="skill-item"><i class="fas fa-laptop-code skill-icon" style="color:#E4E9F0;"></i><span class="skill-name">IntelliJ IDE</span></div>
+                            <div class="skill-item"><i class="fas fa-code skill-icon" style="color:#5EEAD4;"></i><span class="skill-name">VS Code</span></div>
+                            <div class="skill-item"><i class="fab fa-git-alt skill-icon" style="color:#FF6B6B;"></i><span class="skill-name">Git</span></div>
+                            <div class="skill-item"><i class="fas fa-rocket skill-icon" style="color:#5EEAD4;"></i><span class="skill-name">Google Antigravity</span></div>
+                            <div class="skill-item"><i class="fas fa-project-diagram skill-icon" style="color:#F5A623;"></i><span class="skill-name">n8n</span></div>
+                            <div class="skill-item"><i class="fas fa-puzzle-piece skill-icon" style="color:#4ADE80;"></i><span class="skill-name">Google Stitch</span></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section">
+            <div class="container">
+                <p class="eyebrow">// 07 — contact</p>
+                <h2 class="section-title">Get In Touch</h2>
+                <p class="section-desc">Have a project in mind? I'd love to hear about it and discuss how we can bring your ideas to life.</p>
+                <div class="contact-container">
+                    <div class="contact-wrapper">
+                        <div class="contact-info">
+                            <div class="contact-item">
+                                <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+                                <div class="contact-details">
+                                    <h3>Email</h3>
+                                    <p><a href="mailto:joicegrge2002@gmail.com">joicegrge2002@gmail.com</a></p>
+                                </div>
+                            </div>
+                            <div class="contact-item">
+                                <div class="contact-icon"><i class="fas fa-phone"></i></div>
+                                <div class="contact-details">
+                                    <h3>Phone</h3>
+                                    <p><a href="tel:+918139879684">+91 8139879684</a></p>
+                                </div>
+                            </div>
+                            <div class="contact-item">
+                                <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+                                <div class="contact-details">
+                                    <h3>Location</h3>
+                                    <p>Bangalore, India</p>
+                                </div>
+                            </div>
+                            <div class="contact-item">
+                                <div class="contact-icon"><i class="fab fa-instagram"></i></div>
+                                <div class="contact-details">
+                                    <h3>Instagram</h3>
+                                    <p><a href="https://instagram.com/joice.grge" target="_blank">@joice.grge</a></p>
+                                </div>
+                            </div>
+                            <div class="contact-item">
+                                <div class="contact-icon"><i class="fab fa-whatsapp"></i></div>
+                                <div class="contact-details">
+                                    <h3>WhatsApp</h3>
+                                    <p><a href="https://wa.me/918139879684" target="_blank">+91 8139879684</a></p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <footer class="site-footer">
+            <p><span class="prompt">$</span> echo "built by Joice George" <span class="cursor-blink">_</span></p>
+        </footer>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
